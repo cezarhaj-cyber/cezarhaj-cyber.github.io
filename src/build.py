@@ -345,7 +345,7 @@ def page():
   </section>
 </main>
 <footer>
-  <div class="wrap">{bi("Actualizat: noiembrie 2026", "Last updated: November 2026")} · Mihai Cezar Hâj</div>
+  <div class="wrap">{bi("Actualizat: decembrie 2026", "Last updated: December 2026")} · Mihai Cezar Hâj</div>
 </footer>
 <script>{JS}</script>
 </body>
