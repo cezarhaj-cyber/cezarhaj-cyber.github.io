@@ -45,7 +45,8 @@ def experience():
             org += f' · {link(e["url"], urlparse(e["url"]).netloc.replace("www.", ""))}'
         outputs = ""
         if e["out"]:
-            items = "".join(f"<li>{o}</li>" for o in e["out"])
+            items = "".join(f"<li>{cit} " + " ".join(link(u, "link ↗") for u in urls) + "</li>"
+                            for cit, urls in e["out"])
             outputs = (f'<div class="outputs"><span class="lbl">{bi("Rezultate-cheie", "Key outputs")}</span>'
                        f'<ul>{items}</ul></div>')
         badge = f'<span class="badge">{bi("în curs", "current")}</span>' if current else ""
@@ -201,6 +202,8 @@ h3{font-size:1.02rem;line-height:1.4;margin:0 0 4px}
 .outputs{font-size:.92rem;margin:6px 0 8px}
 .outputs .lbl{font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent2)}
 .outputs ul{margin:4px 0 0;padding-left:18px}
+.outputs li{margin:0 0 4px}
+.outputs a{font-size:.8rem;white-space:nowrap}
 .tags{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px}
 .tags li{background:var(--chip);color:#36506f;font-size:.75rem;padding:2px 9px;border-radius:999px}
 .certs{margin-top:14px;font-size:.95rem}
@@ -242,7 +245,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
   .job,.roles li,.skill,.pubs li{break-inside:avoid}
   h2{break-after:avoid}
   a{color:var(--ink);text-decoration:none}
-  .pubs a{display:none}
+  .pubs a,.outputs a{display:none}
 }
 """
 

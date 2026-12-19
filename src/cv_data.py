@@ -72,6 +72,16 @@ AREAS = [
 ]
 
 EXPERIENCE = [
+    E("2026-06", "Iunie 2026 – Prezent", "June 2026 – Present",
+      "Expert cheie — contractul nr. 42530/47/18.06.2026 „Servicii de consultanță și asistență tehnică pentru analiza evaluabilității, asigurarea calității studiului de impact și dezvoltarea capacității de evaluare a persoanelor implicate în evaluarea Programului Regiunea Centru”",
+      "Key expert — contract no. 42530/47/18.06.2026 “Consultancy and technical assistance for the evaluability analysis, quality assurance of the impact study and evaluation capacity building for the persons involved in evaluating the Centru Region Programme”",
+      "Elaborarea studiului privind evaluabilitatea Programului Regiunea Centru (PR Centru): recenzia literaturii de specialitate, analiza stadiului implementării fiecărei priorități, analiza evaluabilității pentru fiecare studiu de evaluare și recomandări; contribuție la conceperea metodologiei de evaluare și a instrumentelor specifice studiului de evaluabilitate; asigurarea calității studiilor de evaluare ale programului prin grile de control pentru rapoartele preliminare, intermediare și finale; participare la întâlnirile de lucru cu experții evaluatori; coaching și sprijin pentru personalul Autorității de Management în monitorizarea rapoartelor de evaluare (dezvoltarea capacității de evaluare); prezentarea rezultatelor în Comitetul de Monitorizare al PR Centru.",
+      "Preparing the evaluability study of the Centru Region Programme (PR Centru): literature review, analysis of the implementation status of each priority, evaluability analysis for each planned evaluation study, and recommendations; contributing to the evaluation methodology and the instruments of the evaluability study; quality assurance of the programme’s evaluation studies through control grids for the preliminary, interim and final reports; working meetings with the evaluation experts; coaching and support for Managing Authority staff in monitoring evaluation reports (evaluation capacity building); presenting results to the PR Centru Monitoring Committee.",
+      "Goldbach Consulting SRL, București (lider al asocierii Goldbach Consulting – Smart Integration) — beneficiar final: Agenția pentru Dezvoltare Regională Centru",
+      "Goldbach Consulting SRL, Bucharest (lead of the Goldbach Consulting – Smart Integration consortium) — final beneficiary: Centru Regional Development Agency", None,
+      "Evaluare de programe & politici, analiza evaluabilității, asigurarea calității evaluării, dezvoltarea capacității de evaluare, fonduri europene, dezvoltare regională",
+      "Programme & policy evaluation, evaluability assessment, evaluation quality assurance, evaluation capacity building, EU funds, regional development"),
+
     E("2025-08", "August 2025 – Prezent", "August 2025 – Present",
       "Manager de proiect (pro bono) — proiect ERASMUS+ „Consolidarea monitorizării inserției absolvenților în România: implementarea Eurograduate 2026 (euROgrad-26)”",
       "Project manager (pro bono) — ERASMUS+ project “Strengthening graduate tracking in Romania: implementing Eurograduate 2026 (euROgrad-26)”",
@@ -124,8 +134,7 @@ EXPERIENCE = [
       "Consultant on basic digital-skills development; co-author of DigComp PA, the general digital competence framework for civil servants. Contributed to a comprehensive assessment of Romania’s digital-skills training policies and of digital-competence needs against European and national policy, including job analysis in central public institutions, international benchmarks and foresight scenarios (Output 1); the design, piloting and finalisation of the national digital competence framework, with seven competence areas, descriptors and A–B–C proficiency levels (Output 2); recommendations for its legal anchoring and operational use in recruitment, performance management and training (Output 3); proposals to update the National Institute of Administration’s training-needs methodology (Output 4); and a distilled framework with lessons learned for other EU Member States (Output 5). The outputs set the evidence base, governance model and phased roadmap for embedding digital competences in HR management across Romania’s public administration.",
       WB_RO, WB_EN, None,
       "Administrație publică, competențe digitale, cadre de competențe digitale, asistență tehnică",
-      "Public administration, digital skills, digital competence frameworks, technical assistance",
-      out=["World Bank. (2024). <i>Report on the assessment of the current and future digital-competence needs of the Romanian public administration (Output 1)</i>. World Bank."]),
+      "Public administration, digital skills, digital competence frameworks, technical assistance"),
 
     E("2023-01", "Ianuarie 2023 – Aprilie 2024", "January 2023 – April 2024",
       "Expert evaluator (pro bono) — Comisia Europeană „Raport privind implementarea și impactul programului Erasmus+ în educație, formare profesională, tineret și sport în România” (evaluarea finală 2014–2020 și evaluarea intermediară 2021–2027)",
@@ -161,8 +170,7 @@ EXPERIENCE = [
       "Coordinating the content team; analysing practice on the ground and developing a monitoring system for the EHEA fundamental values (institutional autonomy, academic freedom and integrity, student and staff participation in higher education governance, and public responsibility of and for higher education institutions); piloting flexible learning pathways using micro-credentials.",
       UEF_RO, UEF_EN, UEF_URL,
       "Învățământ superior, Procesul Bologna & SEÎS, valori fundamentale, dezvoltare de politici & consultanță",
-      "Higher education, Bologna Process & EHEA, fundamental values, policy development & advice",
-      out=["Fundamental Values Working Group. (2024). <i>Technical policy framework of indicators for the fundamental values of higher education</i>. European Higher Education Area."]),
+      "Higher education, Bologna Process & EHEA, fundamental values, policy development & advice"),
 
     E("2022-04", "Aprilie 2022 – Iunie 2022", "April 2022 – June 2022",
       "Expert — studiu privind antreprenoriatul în Regiunea Vest, proiect POCU „Viitorul tău în antreprenoriat – soluție pentru o carieră de succes” (142048)",
@@ -180,9 +188,7 @@ EXPERIENCE = [
       "Collecting and brokering information to showcase good practice in the Community of Practice (CoP) of the European Digital Education Hub and to a wider audience (Task 3 – Gathering and curating information and data); coordinating and contributing to short papers on cutting-edge innovation in digital education, CoP synthesis reports and monthly cross-sector articles; mapping national good practice for dissemination through the Hub.",
       UEF_RO, UEF_EN, UEF_URL,
       "Învățământ superior, educație digitală, cercetare aplicată",
-      "Higher education, digital education, applied research",
-      out=["European Education and Culture Executive Agency, Curaj, A., &amp; Hâj, C. (Eds.). (2023). <i>Framing the European way for the digital decade: Inspiring practices in digital education across the EU</i>. Publications Office of the European Union.",
-           "European Commission. (2025). <i>Driving digital transformation in education – Innovative practices from the EU</i>."]),
+      "Higher education, digital education, applied research"),
 
     E("2022-02", "Februarie 2022 – Decembrie 2023", "February 2022 – December 2023",
       "Consultant / expert în politici educaționale (contract-cadru, la cerere) — proiect UE & CoE „Inclusive Schools: Making a Difference for Roma Children” (INSCHOOL)",
@@ -223,8 +229,7 @@ EXPERIENCE = [
       "Comprehensive analysis of the institutional, legal and budgetary framework for school-education funding in Romania: core, complementary and supplementary funding, the per-student standard cost and redistribution procedures at central and local level. In-depth case study of Dâmbovița County using Forexebug budget-execution data, school-network statistics and an analysis of national social programmes (“Vocational Scholarship”, “Money for High School”, “Euro 200”, “Hot Meal”), identifying systemic gaps: underfunded non-salary costs, a funding formula ill-suited to small and rural schools, limited transparency in redistribution and insufficient support for children at risk of early school leaving. The report made targeted recommendations to central and local authorities.",
       "Organizația Umanitară Concordia, București", "Concordia Humanitarian Organisation, Bucharest", "https://www.concordia.org.ro/",
       "Învățământ preuniversitar, finanțarea educației, dezvoltare de politici & consultanță, cercetare aplicată",
-      "School education, education finance, policy development & advice, applied research",
-      out=["Haj, C. M. (2022). <i>Public financing for children in difficulty to access a quality education</i>. Coalition for Education / CONCORDIA."]),
+      "School education, education finance, policy development & advice, applied research"),
 
     E("2021-01", "Ianuarie 2021 – Mai 2023", "January 2021 – May 2023",
       "Expert (pro bono) — „Start în carieră prin masteratul didactic (MaD)” (SMIS 140783)",
@@ -233,8 +238,7 @@ EXPERIENCE = [
       "Coordinated the impact study on the teaching master’s programme (an evaluation of initial teacher-training policy): designed the impact-evaluation methodology, collected and analysed data, led the research team and wrote the study.",
       UEF_RO, UEF_EN, UEF_URL,
       "Învățământ superior, formarea cadrelor didactice, evaluare de impact, cercetare aplicată",
-      "Higher education, teacher training, impact evaluation, applied research",
-      out=["Hâj, C. M., et al. (2023). <i>Studiu de impact. Implementarea programului de masterat didactic</i>. UEFISCDI Publishing House."]),
+      "Higher education, teacher training, impact evaluation, applied research"),
 
     E("2021-01", "Ianuarie 2021 – Iulie 2021", "January 2021 – July 2021",
       "Expert contributor — programul „România Educată”", "Contributing expert — “Educated Romania” programme",
@@ -258,8 +262,7 @@ EXPERIENCE = [
       "Contributed to the first comprehensive evaluation of the 2014–2020 Human Capital Operational Programme interventions in Romania’s education sector, covering five evaluation themes and 16 specific objectives (preventing early school leaving, education quality, continuing vocational training, labour-market relevance). Coordinated parts of the mixed-methods design: statistical analysis of administrative data (SMIS/SIIIR), counterfactual impact evaluation, 40 case studies, five surveys, a Delphi survey, regional workshops, a national focus group and GIS mapping; interviewed authorities, beneficiaries and stakeholders; and helped synthesise findings on effectiveness, net impact, unintended effects and sustainability. The evaluation informed the 2021–2027 programming period.",
       ARCH_RO, ARCH_EN, None,
       "Învățământ preuniversitar, fonduri europene, evaluare de programe & politici, evaluare de impact",
-      "School education, EU funds, programme & policy evaluation, impact evaluation",
-      out=["Ministry of European Investments and Projects. (2021). <i>Prima evaluare a intervențiilor POCU 2014–2020 în domeniul educației</i>. MIPE."]),
+      "School education, EU funds, programme & policy evaluation, impact evaluation"),
 
     E("2019-11", "Noiembrie 2019 – Martie 2022", "November 2019 – March 2022",
       "Expert (consultant)", "Expert (consultant)",
@@ -293,9 +296,7 @@ EXPERIENCE = [
       "Coordinated activities and overall project management; oversaw work packages on internationalisation, equity, university management and IT infrastructure. Key activities: the new Study in Romania portal, the institutional development fund (FDI) and habilitation platforms, and data-management and visualisation modules for universities; a platform linking graduate data with the employment register and graduate-survey results; and a study on access, progression and completion policies. Member of the teams evaluating social policies in higher education.",
       UEF_RO, UEF_EN, "http://www.pocu-intl.uefiscdi.ro",
       "Management de proiect, sisteme de date, dezvoltare de platforme, învățământ superior, evaluare de politici",
-      "Project management, data systems, platform development, higher education, policy evaluation",
-      out=["Hâj, C. M., et al. (2022). <i>Abandonul în învățământul superior românesc. Definire, măsurare, interpretare</i>. UEFISCDI Publishing House.",
-           "Deaconu, Ș.-M., Hâj, C. M., Bunescu, L., et al. (2021). <i>Study on the employability of higher-education graduates in Romania 2021</i>. UEFISCDI Publishing House."]),
+      "Project management, data systems, platform development, higher education, policy evaluation"),
 
     E("2018-12", "Decembrie 2018 – Decembrie 2019", "December 2018 – December 2019",
       "Manager de proiect — „Instrumente pentru consolidarea dialogului structurat în politicile publice din sectorul de tineret” (MySMIS 111432 / SIPOCA 277)",
@@ -357,9 +358,7 @@ EXPERIENCE = [
       "Evaluated higher education admission policies across the EU, and in detail in Romania, France, Germany, Ireland, Lithuania, the Netherlands, Norway and Spain, and their impact on outcomes: literature review, indicator-matrix desk research, validation with specialists from 38 countries, eight national case studies with semi-structured interviews, analysis of international datasets (SPSS, Tableau) and a counterfactual impact evaluation of efficiency, effectiveness and equity.",
       UEF_RO, UEF_EN, None,
       "Învățământ superior, echitate & dimensiune socială, evaluare de impact, cercetare aplicată",
-      "Higher education, equity & social dimension, impact evaluation, applied research",
-      out=["Orr, D., Usher, A., Haj, C., Atherton, G., &amp; Geanta, I. (2018). <i>Study on the impact of admission systems on higher education outcomes</i>, Vols. I–II. Publications Office of the European Union.",
-           "Haj, C., Geanta, I., &amp; Orr, D. (2018). <i>A typology of admission systems across Europe</i>. Springer."]),
+      "Higher education, equity & social dimension, impact evaluation, applied research"),
 
     E("2015-11", "Noiembrie 2015 – Ianuarie 2017", "November 2015 – January 2017",
       "Consilier al ministrului Educației Naționale și Cercetării Științifice", "Adviser to the Minister of National Education and Scientific Research",
@@ -376,8 +375,7 @@ EXPERIENCE = [
       "Coordinated activities and overall project management; oversaw work packages on internationalisation, equity and university management; member of the teams that produced the Strategic Framework for Equitable Higher Education, the Practical Guide to Internationalisation, the university-management study and the equity impact studies; supported 20 universities in developing internationalisation strategies. Approx. 120 experts coordinated; budget approx. EUR 2.4 million (structural funds).",
       UEF_RO, UEF_EN, None,
       "Învățământ superior, internaționalizare, echitate & dimensiune socială, management de proiect",
-      "Higher education, internationalisation, equity & social dimension, project management",
-      out=["Alexe, D., et al. (2015). <i>Strategic framework for an equitable higher education</i>. Prospective Press."]),
+      "Higher education, internationalisation, equity & social dimension, project management"),
 
     E("2015-01", "Ianuarie 2015 – Iunie 2015", "January 2015 – June 2015",
       "Consultant evaluator", "Evaluation consultant",
@@ -385,8 +383,7 @@ EXPERIENCE = [
       "Prepared the impact study “The internationalisation of universities in Romania through EU education and training programmes: impact analysis” (evaluating the impact of the 2007–2013 Lifelong Learning Programme on the Romanian education system).",
       "Agenția Națională pentru Programe Comunitare în Domeniul Educației și Formării Profesionale (ANPCDEFP), București", "National Agency for Community Programmes in Education and Vocational Training (ANPCDEFP), Bucharest", "https://www.anpcdefp.ro/",
       "Învățământ superior, internaționalizare, evaluare de impact",
-      "Higher education, internationalisation, impact evaluation",
-      out=["Santa, R., et al. (2015). <i>The internationalisation of universities in Romania through the EU programmes for education and training: Impact analysis</i>. ANPCDEFP."]),
+      "Higher education, internationalisation, impact evaluation"),
 
     E("2014-04", "Aprilie 2014 – Mai 2014", "April 2014 – May 2014",
       "Consultant pe termen scurt — proiect al Băncii Mondiale „Assistance to the Ministry of National Education for Increasing Tertiary Education Attainment, Quality and Efficiency” (P146187)",
@@ -596,3 +593,50 @@ REPORTS = [
 ]
 
 SCHOLAR_URL = "https://scholar.google.ro/citations?user=c-q1rNoAAAAJ&hl=en"
+
+
+# Key outputs per position: (start, EN title prefix) -> citation prefixes in BOOKS / REPORTS / EXTRA_OUTPUTS
+EXTRA_OUTPUTS = [
+    ("UEFISCDI (POCU 126766). <i>Studiu de impact privind politica de acordare a burselor sociale</i>. UEFISCDI.", ["http://pocu-intl.uefiscdi.ro/images/Rezultate/Studiu_impact_burse_sociale.pdf"]),
+    ("UEFISCDI (POCU 126766). <i>Studiu de impact privind politica de alocare a locurilor speciale pentru absolvenții liceelor din mediul rural</i>. UEFISCDI.", ["http://pocu-intl.uefiscdi.ro/images/Rezultate/Studiu_impact_alocare_locuri_absolventi_liceu_rural_.pdf"]),
+]
+OUTPUTS = {
+    ("2024-06", "Short-term consultant — World Bank project funded by the EU Technical Support Instrument"): [
+        "World Bank. (2024). <i>Report on the assessment", "World Bank. (2024). <i>Proposed Digital",
+        "World Bank. (2024). <i>Report with recommendations", "World Bank. (2024). <i>The Digital Competency"],
+    ("2022-06", "Content coordinator"): ["Fundamental Values Working Group"],
+    ("2022-02", "Information broker"): [
+        "European Education and Culture Executive Agency, Curaj, A., &amp; Hâj, C. (Eds.). (2025)",
+        "European Education and Culture Executive Agency, Curaj, A., &amp; Hâj, C. (Eds.). (2023)"],
+    ("2021-03", "Evaluation expert"): ["Haj, C. M. (2022). <i>Public financing"],
+    ("2021-01", "Expert (pro bono)"): ["Hâj, C. M., Deaconu, Ș.-M., Fiț"],
+    ("2020-07", "Evaluation expert for EU-funded"): ["Ministry of European Investments"],
+    ("2019-07", "Coordinating expert"): [
+        "Bunescu, L.", "Stăvaru, A.-M., Irimia",
+        "Deaconu, Ș.-M., &amp; Hâj, C. M. (2021). <i>Raport privind asumările",
+        "Deaconu, Ș.-M., &amp; Hâj, C. M. (2021). <i>Raport privind utilizarea"],
+    ("2019-01", "Project manager"): [
+        "Mihuț, G.", "Hâj, C. M., Alexe-Coteț, D., &amp; Păunescu", "Hâj, C. M., &amp; Țucă, P. L.",
+        "Cismaru, D.-M.", "Herteliu, C.", "Dragotesc", "Deaconu, Ș.-M., Hâj, C. M., Olah",
+        "Deaconu, Ș.-M., Hâj, C. M., Bunescu", "UEFISCDI (POCU 126766). <i>Studiu de impact privind politica de acordare",
+        "UEFISCDI (POCU 126766). <i>Studiu de impact privind politica de alocare"],
+    ("2017-08", "Senior expert"): ["Curaj, A., Pricopie, R.", "Curaj, A., &amp; Hâj, C. M. (2025)"],
+    ("2016-05", "Policy evaluation expert"): ["Orr, D., Usher", "Haj, C., Geanta, I., &amp; Orr"],
+    ("2015-04", "Public-policy expert — HRD OP"): ["Alexe, D., Fartușnic", "Petcu, V.", "Alexe, D., Georgescu", "Alexe, D., Gologan"],
+    ("2015-01", "Evaluation consultant"): ["Santa, R., Ciucanu"],
+    ("2014-04", "Short-term consultant — World Bank project “Assistance"): ["Haj, C. M., Gheorghiu"],
+}
+
+
+def resolve_output(prefix):
+    hits = [p for p in BOOKS + REPORTS + EXTRA_OUTPUTS if p[0].startswith(prefix)]
+    assert len(hits) == 1, (prefix, len(hits))
+    return hits[0]
+
+
+for _e in EXPERIENCE:
+    _keys = [v for (st, pre), v in OUTPUTS.items() if _e["start"] == st and _e["title"][1].startswith(pre)]
+    assert len(_keys) <= 1, _e["title"][1]
+    _e["out"] = [resolve_output(k) for k in (_keys[0] if _keys else [])]
+_used = sum(1 for (st, pre) in OUTPUTS if any(e["start"] == st and e["title"][1].startswith(pre) for e in EXPERIENCE))
+assert _used == len(OUTPUTS), (_used, len(OUTPUTS))
