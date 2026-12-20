@@ -116,7 +116,7 @@ def pubs(items):
 
 STATS = [
     ("15+", "ani de experiență în politici publice", "years in public policy"),
-    ("310", "citări · indice h 12 (Google Scholar, iun. 2026)", "citations · h-index 12 (Google Scholar, Jun 2026)"),
+    ("340", "citări · indice h 12 (Google Scholar, dec. 2026)", "citations · h-index 12 (Google Scholar, Dec 2026)"),
 ]
 
 
@@ -340,7 +340,7 @@ def page():
   </section>
   <section>
     {h2("Publicații", "Publications", "publications")}
-    <p>{bi("Indicatori de citare (Google Scholar, iunie 2026): 310 citări · indice h 12 · indice i10 14. Lista completă și actualizată: ", "Citation metrics (Google Scholar, June 2026): 310 citations · h-index 12 · i10-index 14. Full, up-to-date list: ")}{link(SCHOLAR_URL, "Google Scholar")}.</p>
+    <p>{bi("Indicatori de citare (Google Scholar, decembrie 2026): 340 de citări · indice h 12 · indice i10 14. Lista completă și actualizată: ", "Citation metrics (Google Scholar, December 2026): 340 citations · h-index 12 · i10-index 14. Full, up-to-date list: ")}{link(SCHOLAR_URL, "Google Scholar")}.</p>
     <h3 class="sub">{bi("Cărți, capitole și articole", "Books, chapters and articles")}</h3>
     {pubs(BOOKS)}
     <h3 class="sub">{bi("Studii, rapoarte și note de politici", "Studies, reports and policy briefs")}</h3>
